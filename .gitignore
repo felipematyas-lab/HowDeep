@@ -1,0 +1,11 @@
+.pytest_cache/
+.vscode/
+__pycache__/
+data/
+!src/data/
+weights/
+outputs/.tmp*
+outputs/*.tmp*
+outputs/**/exported
+**Entrega
+trash/

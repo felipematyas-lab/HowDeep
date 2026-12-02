@@ -1,0 +1,7 @@
+numpy
+opencv-python
+onnxruntime
+matplotlib   # gráfico do eval_tum.py / eval_hammer.py
+pillow       # leitura do depth.png do HAMMER
+# opcional (MiDaS / Depth Anything): usar o ambiente do projeto DepthEstimation
+# pytest (para os testes)

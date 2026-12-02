@@ -1,0 +1,64 @@
+{
+  "frames_total": 29,
+  "frames_used": 29,
+  "frames_excluded_gt_invalid": 0,
+  "same_action_group_pct": 0.0,
+  "same_turn_direction_pct": null,
+  "gt_blocked_frames": 29,
+  "missed_obstacle_pct": 100.0,
+  "gt_critical_frames": 0,
+  "missed_critical_pct": null,
+  "false_alarm_pct": null,
+  "mean_abs_front_error_m": 1.3513793103448277,
+  "mean_abs_v_diff_mps": 0.2669310344827586,
+  "absrel_0.5_4m": 1.8955843119785702,
+  "delta1_0.5_4m": 0.0,
+  "median_pred_over_gt": 2.853969935713143,
+  "model_ms_mean": 66.27241379310345,
+  "align_mode": "inverso_afim",
+  "absrel_aligned": 0.09822758620689655,
+  "delta1_aligned": 0.9374068965517239,
+  "align_scale": {
+    "p10": 0.00158,
+    "median": 0.0018,
+    "p90": 0.0019
+  },
+  "align_shift": {
+    "p10": 0.52034,
+    "median": 0.5744,
+    "p90": 0.6286999999999999
+  },
+  "definitions": {
+    "missed_obstacle": "verdade com espaço livre à frente < 1.2 m e modelo >= 1.2 m",
+    "missed_critical": "verdade com espaço livre à frente < 0.45 m e modelo >= 0.45 m (modelo não pararia)",
+    "false_alarm": "verdade livre (>= 1.2 m) e modelo com obstáculo (< 1.2 m)",
+    "median_pred_over_gt": "< 1 = modelo subestima a distância; > 1 = superestima"
+  },
+  "model": "midas",
+  "independent_samples": true,
+  "hfov_deg_min_max": [
+    70.1,
+    70.1
+  ],
+  "params": {
+    "band_top": 0.3,
+    "band_bottom": 0.6,
+    "n_sectors": 7,
+    "percentile": 10.0,
+    "max_range": 10.0,
+    "half_width": 0.3,
+    "stop_dist": 0.45,
+    "clear_dist": 1.2,
+    "v_max": 0.3,
+    "w_max": 1.0,
+    "turn_gain": 1.5,
+    "smoothing": 0.5,
+    "hysteresis_rad": 0.2
+  },
+  "calibrator": {
+    "scale": 0.0005901334973989198,
+    "shift": 0.20263277281483633
+  },
+  "dataset": "HAMMER",
+  "depth_unit_m": 1.0
+}

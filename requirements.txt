@@ -1,0 +1,21 @@
+# Core
+numpy>=1.26,<2.4
+torch>=2.2
+depth-anything-v2==0.1.0
+timm==1.0.19
+einops==0.6.0
+opencv-python>=4.8
+h5py>=3.10
+PyYAML>=6.0
+matplotlib>=3.8
+pandas>=2.1
+psutil>=5.9
+Pillow>=10.0
+
+# Testes
+pytest>=8.0
+
+# Backends opcionais de profiling
+onnx>=1.18
+onnxruntime>=1.18
+openvino>=2025.4

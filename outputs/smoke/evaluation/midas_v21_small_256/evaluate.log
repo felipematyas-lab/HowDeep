@@ -1,0 +1,16 @@
+2026-11-04 21:58:30,211 | INFO | depth_estimation | Dispositivo: cpu
+2026-11-04 21:58:32,793 | INFO | depth_estimation | NYU Depth V2: 1014 amostras em split calibration (seed=42)
+2026-11-04 21:58:33,595 | INFO | depth_estimation | Calibrador: scale=0.000689032 shift=0.136078 pixels=500000 rmse_inverso=0.129194
+2026-11-04 21:58:33,598 | INFO | depth_estimation | NYU Depth V2: 218 amostras em split test (seed=42)
+2026-11-04 21:58:34,305 | INFO | depth_estimation | Lote 1 concluído
+2026-11-04 21:58:34,992 | INFO | depth_estimation | Lote 2 concluído
+2026-11-04 21:58:35,673 | INFO | depth_estimation | Lote 3 concluído
+2026-11-04 21:58:36,243 | INFO | depth_estimation | Lote 4 concluído
+2026-11-04 21:58:36,915 | INFO | depth_estimation | Lote 5 concluído
+2026-11-04 21:58:37,452 | INFO | depth_estimation | Lote 6 concluído
+2026-11-04 21:58:38,158 | INFO | depth_estimation | Lote 7 concluído
+2026-11-04 21:58:38,772 | INFO | depth_estimation | Lote 8 concluído
+2026-11-04 21:58:39,340 | INFO | depth_estimation | Lote 9 concluído
+2026-11-04 21:58:39,914 | INFO | depth_estimation | Lote 10 concluído
+2026-11-04 21:58:40,163 | INFO | depth_estimation | Métricas: {'abs_rel': 0.19980305397808426, 'sq_rel': 0.1724130329051619, 'rmse': 0.7597814333233847, 'rmse_log': 0.24170670430539426, 'delta_1': 0.584846160295104, 'delta_2': 0.9551068913480886, 'delta_3': 0.9943825452716297, 'pixel_count': 2385600}
+2026-11-04 21:58:40,163 | INFO | depth_estimation | Resultados em outputs\smoke\evaluation\midas_v21_small_256

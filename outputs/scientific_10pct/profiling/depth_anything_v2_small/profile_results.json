@@ -1,0 +1,213 @@
+{
+  "model": "depth_anything_v2_small",
+  "device": "cpu",
+  "warmup": 5,
+  "runs": 30,
+  "results": [
+    {
+      "label": "pytorch_256x256",
+      "backend": "pytorch",
+      "resolution": "256x256",
+      "mean_latency_ms": 77.61516999986877,
+      "std_latency_ms": 6.620089775769346,
+      "median_latency_ms": 77.60530000086874,
+      "p95_latency_ms": 86.35374000441516,
+      "fps": 12.884079233501527,
+      "runs": 30,
+      "rss_mb": 527.98046875,
+      "cuda_peak_mb": null
+    },
+    {
+      "label": "onnx_cpu_256x256",
+      "backend": "onnxruntime_cpu",
+      "resolution": "256x256",
+      "mean_latency_ms": 57.41218000087732,
+      "std_latency_ms": 6.920902502251337,
+      "median_latency_ms": 57.49490000016522,
+      "p95_latency_ms": 69.19316999774308,
+      "fps": 17.41790679233429,
+      "runs": 30,
+      "input_shape": [
+        1,
+        3,
+        256,
+        256
+      ],
+      "rss_mb": 575.2265625,
+      "cuda_peak_mb": null
+    },
+    {
+      "label": "openvino_cpu_256x256",
+      "backend": "openvino_cpu",
+      "resolution": "256x256",
+      "mean_latency_ms": 18.809610000365257,
+      "std_latency_ms": 0.9753382264748552,
+      "median_latency_ms": 18.54394999827491,
+      "p95_latency_ms": 20.231530000455674,
+      "fps": 53.164313347303924,
+      "runs": 30,
+      "input_shape": [
+        1,
+        3,
+        256,
+        256
+      ],
+      "rss_mb": 697.70703125,
+      "cuda_peak_mb": null
+    },
+    {
+      "label": "pytorch_384x384",
+      "backend": "pytorch",
+      "resolution": "384x384",
+      "mean_latency_ms": 198.22018666842874,
+      "std_latency_ms": 10.161736706554256,
+      "median_latency_ms": 198.90049999958137,
+      "p95_latency_ms": 216.74591000773944,
+      "fps": 5.044894855601878,
+      "runs": 30,
+      "rss_mb": 729.2734375,
+      "cuda_peak_mb": null
+    },
+    {
+      "label": "onnx_cpu_384x384",
+      "backend": "onnxruntime_cpu",
+      "resolution": "384x384",
+      "mean_latency_ms": 141.20553666677247,
+      "std_latency_ms": 13.32264623742401,
+      "median_latency_ms": 138.98559999506688,
+      "p95_latency_ms": 152.84258500178112,
+      "fps": 7.08187528340249,
+      "runs": 30,
+      "input_shape": [
+        1,
+        3,
+        384,
+        384
+      ],
+      "rss_mb": 750.42578125,
+      "cuda_peak_mb": null
+    },
+    {
+      "label": "openvino_cpu_384x384",
+      "backend": "openvino_cpu",
+      "resolution": "384x384",
+      "mean_latency_ms": 42.149630000252124,
+      "std_latency_ms": 0.5042162878238903,
+      "median_latency_ms": 42.127950000576675,
+      "p95_latency_ms": 42.73103999803425,
+      "fps": 23.725000670089354,
+      "runs": 30,
+      "input_shape": [
+        1,
+        3,
+        384,
+        384
+      ],
+      "rss_mb": 736.83984375,
+      "cuda_peak_mb": null
+    },
+    {
+      "label": "pytorch_518x518",
+      "backend": "pytorch",
+      "resolution": "518x518",
+      "mean_latency_ms": 462.2721500010812,
+      "std_latency_ms": 20.628161670948057,
+      "median_latency_ms": 458.6605500080623,
+      "p95_latency_ms": 498.27995500018005,
+      "fps": 2.1632278734456776,
+      "runs": 30,
+      "rss_mb": 859.8046875,
+      "cuda_peak_mb": null
+    },
+    {
+      "label": "onnx_cpu_518x518",
+      "backend": "onnxruntime_cpu",
+      "resolution": "518x518",
+      "mean_latency_ms": 335.99850000076304,
+      "std_latency_ms": 12.787560831824958,
+      "median_latency_ms": 336.99684999737656,
+      "p95_latency_ms": 358.098875003634,
+      "fps": 2.9762037628076583,
+      "runs": 30,
+      "input_shape": [
+        1,
+        3,
+        518,
+        518
+      ],
+      "rss_mb": 885.03515625,
+      "cuda_peak_mb": null
+    },
+    {
+      "label": "openvino_cpu_518x518",
+      "backend": "openvino_cpu",
+      "resolution": "518x518",
+      "mean_latency_ms": 88.13901666580932,
+      "std_latency_ms": 9.48780829889467,
+      "median_latency_ms": 85.26420000271173,
+      "p95_latency_ms": 98.5544400005892,
+      "fps": 11.34571314531034,
+      "runs": 30,
+      "input_shape": [
+        1,
+        3,
+        518,
+        518
+      ],
+      "rss_mb": 866.2734375,
+      "cuda_peak_mb": null
+    },
+    {
+      "label": "pytorch_480x640",
+      "backend": "pytorch",
+      "resolution": "480x640",
+      "mean_latency_ms": 578.5776800000652,
+      "std_latency_ms": 15.638440311869358,
+      "median_latency_ms": 578.146599997126,
+      "p95_latency_ms": 600.5324150042725,
+      "fps": 1.7283763867280315,
+      "runs": 30,
+      "rss_mb": 879.75,
+      "cuda_peak_mb": null
+    },
+    {
+      "label": "onnx_cpu_480x640",
+      "backend": "onnxruntime_cpu",
+      "resolution": "480x640",
+      "mean_latency_ms": 418.2212866677825,
+      "std_latency_ms": 12.291328093870595,
+      "median_latency_ms": 415.3166499963845,
+      "p95_latency_ms": 438.5083150060381,
+      "fps": 2.391078675042091,
+      "runs": 30,
+      "input_shape": [
+        1,
+        3,
+        640,
+        480
+      ],
+      "rss_mb": 905.12109375,
+      "cuda_peak_mb": null
+    },
+    {
+      "label": "openvino_cpu_480x640",
+      "backend": "openvino_cpu",
+      "resolution": "480x640",
+      "mean_latency_ms": 105.5659133339456,
+      "std_latency_ms": 1.835473932734594,
+      "median_latency_ms": 104.96755000349367,
+      "p95_latency_ms": 109.26382500183536,
+      "fps": 9.472754683953855,
+      "runs": 30,
+      "input_shape": [
+        1,
+        3,
+        640,
+        480
+      ],
+      "rss_mb": 901.390625,
+      "cuda_peak_mb": null
+    }
+  ],
+  "note": "Backends indisponíveis permanecem na tabela com status e erro."
+}

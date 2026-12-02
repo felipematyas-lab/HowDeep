@@ -1,0 +1,8 @@
+{
+  "scale": 0.0006890315259516963,
+  "shift": 0.1360779700419435,
+  "min_depth": 0.1,
+  "max_depth": 10.0,
+  "fit_samples": 5,
+  "fit_pixels": 500000
+}

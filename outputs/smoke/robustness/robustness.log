@@ -1,0 +1,20 @@
+2026-10-26 23:23:30,795 | INFO | depth_estimation | NYU Depth V2: 1014 amostras em split calibration (seed=42)
+2026-10-26 23:23:36,482 | INFO | depth_estimation | Calibrador: scale=0.100242 shift=0.177772 pixels=500000 rmse_inverso=0.116101
+2026-10-26 23:23:36,486 | INFO | depth_estimation | NYU Depth V2: 218 amostras em split test (seed=42)
+2026-10-26 23:23:46,199 | INFO | depth_estimation | gaussian_noise severidade 0.02: AbsRel=0.1676 RMSE=0.6896
+2026-10-26 23:23:50,143 | INFO | depth_estimation | gaussian_noise severidade 0.05: AbsRel=0.1705 RMSE=0.7144
+2026-10-26 23:23:53,489 | INFO | depth_estimation | gaussian_noise severidade 0.1: AbsRel=0.1737 RMSE=0.7434
+2026-10-26 23:23:56,290 | INFO | depth_estimation | low_light severidade 0.6: AbsRel=0.1708 RMSE=0.7017
+2026-10-26 23:23:59,266 | INFO | depth_estimation | low_light severidade 0.4: AbsRel=0.1722 RMSE=0.7103
+2026-10-26 23:24:01,831 | INFO | depth_estimation | low_light severidade 0.2: AbsRel=0.1759 RMSE=0.7218
+2026-10-26 23:24:01,986 | INFO | depth_estimation | Robustez concluída: outputs\smoke\robustness
+2026-10-27 00:44:28,699 | INFO | depth_estimation | NYU Depth V2: 1014 amostras em split calibration (seed=42)
+2026-10-27 00:44:31,084 | INFO | depth_estimation | Calibrador: scale=0.100242 shift=0.177772 pixels=500000 rmse_inverso=0.116101
+2026-10-27 00:44:31,086 | INFO | depth_estimation | NYU Depth V2: 218 amostras em split test (seed=42)
+2026-10-27 00:44:36,000 | INFO | depth_estimation | gaussian_noise severidade 0.02: AbsRel=0.1676 RMSE=0.6896
+2026-10-27 00:44:38,429 | INFO | depth_estimation | gaussian_noise severidade 0.05: AbsRel=0.1705 RMSE=0.7144
+2026-10-27 00:44:40,872 | INFO | depth_estimation | gaussian_noise severidade 0.1: AbsRel=0.1737 RMSE=0.7434
+2026-10-27 00:44:43,252 | INFO | depth_estimation | low_light severidade 0.6: AbsRel=0.1708 RMSE=0.7017
+2026-10-27 00:44:45,658 | INFO | depth_estimation | low_light severidade 0.4: AbsRel=0.1722 RMSE=0.7103
+2026-10-27 00:44:48,068 | INFO | depth_estimation | low_light severidade 0.2: AbsRel=0.1759 RMSE=0.7218
+2026-10-27 00:44:48,220 | INFO | depth_estimation | Robustez concluída: outputs\smoke\robustness

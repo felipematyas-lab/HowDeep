@@ -1,0 +1,47 @@
+{
+  "frames_total": 357,
+  "frames_used": 357,
+  "frames_excluded_gt_invalid": 0,
+  "same_action_group_pct": 100.0,
+  "same_turn_direction_pct": null,
+  "gt_blocked_frames": 0,
+  "missed_obstacle_pct": null,
+  "gt_critical_frames": 0,
+  "missed_critical_pct": null,
+  "false_alarm_pct": 0.0,
+  "mean_abs_front_error_m": 2.4816358543417367,
+  "mean_abs_v_diff_mps": 0.0,
+  "absrel_0.5_4m": 0.42397645789952504,
+  "delta1_0.5_4m": 0.11535730939616132,
+  "median_pred_over_gt": 0.5917748610178629,
+  "model_ms_mean": 467.4061624649861,
+  "definitions": {
+    "missed_obstacle": "verdade com espaço livre à frente < 1.2 m e modelo >= 1.2 m",
+    "missed_critical": "verdade com espaço livre à frente < 0.45 m e modelo >= 0.45 m (modelo não pararia)",
+    "false_alarm": "verdade livre (>= 1.2 m) e modelo com obstáculo (< 1.2 m)",
+    "median_pred_over_gt": "< 1 = modelo subestima a distância; > 1 = superestima"
+  },
+  "model": "depth_anything",
+  "independent_samples": false,
+  "hfov_deg_min_max": [
+    90.0,
+    90.0
+  ],
+  "params": {
+    "band_top": 0.6,
+    "band_bottom": 0.9,
+    "n_sectors": 7,
+    "percentile": 10.0,
+    "max_range": 10.0,
+    "half_width": 0.3,
+    "stop_dist": 0.45,
+    "clear_dist": 1.2,
+    "v_max": 0.3,
+    "w_max": 1.0,
+    "turn_gain": 1.5,
+    "smoothing": 0.5,
+    "hysteresis_rad": 0.2
+  },
+  "dataset": "TartanAir",
+  "trajectory": "D:\\Depth2.0\\data\\P007"
+}

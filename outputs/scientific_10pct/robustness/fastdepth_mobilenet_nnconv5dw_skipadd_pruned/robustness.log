@@ -1,0 +1,40 @@
+2026-11-27 01:45:45,743 | INFO | depth_estimation | NYU Depth V2: 1014 amostras em split calibration (seed=42)
+2026-11-27 01:45:49,353 | INFO | depth_estimation | Calibrador: scale=0.957761 shift=0.0151934 pixels=14500000 rmse_inverso=0.100948
+2026-11-27 01:45:49,354 | INFO | depth_estimation | NYU Depth V2: 218 amostras em split test (seed=42)
+2026-11-27 01:45:59,420 | INFO | depth_estimation | gaussian_noise severidade 0.02: AbsRel=0.1262 RMSE=0.6938
+2026-11-27 01:46:05,240 | INFO | depth_estimation | gaussian_noise severidade 0.05: AbsRel=0.1378 RMSE=0.7276
+2026-11-27 01:46:11,025 | INFO | depth_estimation | gaussian_noise severidade 0.1: AbsRel=0.1863 RMSE=0.8741
+2026-11-27 01:46:15,164 | INFO | depth_estimation | salt_pepper severidade 0.01: AbsRel=0.1575 RMSE=0.7397
+2026-11-27 01:46:19,276 | INFO | depth_estimation | salt_pepper severidade 0.03: AbsRel=0.1955 RMSE=0.8536
+2026-11-27 01:46:23,387 | INFO | depth_estimation | salt_pepper severidade 0.06: AbsRel=0.2686 RMSE=1.1997
+2026-11-27 01:46:27,570 | INFO | depth_estimation | low_light severidade 0.6: AbsRel=0.1266 RMSE=0.6956
+2026-11-27 01:46:31,710 | INFO | depth_estimation | low_light severidade 0.4: AbsRel=0.1289 RMSE=0.7079
+2026-11-27 01:46:35,798 | INFO | depth_estimation | low_light severidade 0.2: AbsRel=0.1566 RMSE=0.8065
+2026-11-27 01:46:39,831 | INFO | depth_estimation | motion_blur severidade 5: AbsRel=0.1256 RMSE=0.7005
+2026-11-27 01:46:44,037 | INFO | depth_estimation | motion_blur severidade 11: AbsRel=0.1291 RMSE=0.7545
+2026-11-27 01:46:49,073 | INFO | depth_estimation | motion_blur severidade 17: AbsRel=0.1469 RMSE=0.8435
+2026-11-27 01:46:53,228 | INFO | depth_estimation | defocus_blur severidade 3: AbsRel=0.1265 RMSE=0.7002
+2026-11-27 01:46:57,323 | INFO | depth_estimation | defocus_blur severidade 7: AbsRel=0.1333 RMSE=0.7577
+2026-11-27 01:47:01,425 | INFO | depth_estimation | defocus_blur severidade 11: AbsRel=0.1423 RMSE=0.8168
+2026-11-27 01:47:05,499 | INFO | depth_estimation | contrast severidade 0.8: AbsRel=0.1259 RMSE=0.6888
+2026-11-27 01:47:09,663 | INFO | depth_estimation | contrast severidade 0.6: AbsRel=0.1276 RMSE=0.6998
+2026-11-27 01:47:13,760 | INFO | depth_estimation | contrast severidade 0.4: AbsRel=0.1319 RMSE=0.7216
+2026-11-27 01:47:17,880 | INFO | depth_estimation | fog severidade 0.2: AbsRel=0.1255 RMSE=0.6880
+2026-11-27 01:47:22,075 | INFO | depth_estimation | fog severidade 0.4: AbsRel=0.1289 RMSE=0.7037
+2026-11-27 01:47:26,308 | INFO | depth_estimation | fog severidade 0.6: AbsRel=0.1377 RMSE=0.7268
+2026-11-27 01:47:30,270 | INFO | depth_estimation | rain severidade 0.25: AbsRel=0.1362 RMSE=0.6919
+2026-11-27 01:47:34,338 | INFO | depth_estimation | rain severidade 0.5: AbsRel=0.1495 RMSE=0.7081
+2026-11-27 01:47:38,437 | INFO | depth_estimation | rain severidade 0.75: AbsRel=0.1605 RMSE=0.7269
+2026-11-27 01:47:42,405 | INFO | depth_estimation | snow severidade 0.25: AbsRel=0.1418 RMSE=0.7088
+2026-11-27 01:47:46,408 | INFO | depth_estimation | snow severidade 0.5: AbsRel=0.1530 RMSE=0.7433
+2026-11-27 01:47:50,431 | INFO | depth_estimation | snow severidade 0.75: AbsRel=0.1605 RMSE=0.7707
+2026-11-27 01:47:54,469 | INFO | depth_estimation | shadows severidade 1: AbsRel=0.1347 RMSE=0.6953
+2026-11-27 01:47:58,867 | INFO | depth_estimation | shadows severidade 3: AbsRel=0.1395 RMSE=0.7032
+2026-11-27 01:48:03,660 | INFO | depth_estimation | shadows severidade 5: AbsRel=0.1528 RMSE=0.7057
+2026-11-27 01:48:07,744 | INFO | depth_estimation | occlusions severidade 1: AbsRel=0.1300 RMSE=0.6749
+2026-11-27 01:48:11,812 | INFO | depth_estimation | occlusions severidade 3: AbsRel=0.1418 RMSE=0.6885
+2026-11-27 01:48:15,890 | INFO | depth_estimation | occlusions severidade 5: AbsRel=0.1563 RMSE=0.7042
+2026-11-27 01:48:20,230 | INFO | depth_estimation | lens_distortion severidade 0.05: AbsRel=0.1369 RMSE=0.7064
+2026-11-27 01:48:24,565 | INFO | depth_estimation | lens_distortion severidade 0.1: AbsRel=0.1444 RMSE=0.7290
+2026-11-27 01:48:28,923 | INFO | depth_estimation | lens_distortion severidade 0.15: AbsRel=0.1487 RMSE=0.7436
+2026-11-27 01:48:29,145 | INFO | depth_estimation | Robustez concluída: D:\DepthEstimation\outputs\scientific_10pct\robustness\fastdepth_mobilenet_nnconv5dw_skipadd_pruned

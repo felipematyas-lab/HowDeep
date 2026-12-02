@@ -1,0 +1,85 @@
+# Estimativa de profundidade monocular e avaliação de robustez offline.
+# Modelos comparáveis: Depth Anything V2 Small, MiDaS v2.1 Small e FastDepth.
+project:
+  name: "monocular_depth_nyu_offline"
+  seed: 42
+  device: "auto"
+
+# Bloco legado preservado: continua sendo o padrão de todos os scripts.
+model:
+  name: "depth_anything_v2_small"
+  encoder: "vits"
+  pretrained: true
+  input_size: [518, 518]
+  weights_path: null
+  mean: [0.485, 0.456, 0.406]
+  std: [0.229, 0.224, 0.225]
+
+models:
+  depth_anything_v2_small:
+    pretrained: true
+    input_size: [518, 518]
+    weights_path: null
+    mean: [0.485, 0.456, 0.406]
+    std: [0.229, 0.224, 0.225]
+  midas_v21_small_256:
+    pretrained: true
+    input_size: [256, 320]
+    weights_path: null
+    mean: [0.485, 0.456, 0.406]
+    std: [0.229, 0.224, 0.225]
+  fastdepth_mobilenet_nnconv5dw_skipadd_pruned:
+    pretrained: true
+    input_size: [224, 224]
+    weights_path: null
+    min_depth: 0.1
+
+dataset:
+  name: "nyu_depth_v2"
+  path: "data/nyu_depth_v2_labeled.mat"
+  split: "test"
+  split_seed: 42
+  split_ratios: [0.70, 0.15, 0.15]
+  crop: [45, 41, 471, 601]
+  image_size: [426, 560]
+  min_depth: 0.1
+  max_depth: 10.0
+  batch_size: 1
+  num_workers: 0
+
+calibration:
+  method: "inverse_least_squares"
+  max_samples: 200
+
+evaluation:
+  min_depth: 0.1
+  max_depth: 10.0
+  distance_bins: [[0.0, 1.0], [1.0, 3.0], [3.0, 5.0], [5.0, 10.0]]
+  save_visualizations: true
+  output_dir: "outputs/evaluation"
+
+robustness:
+  seed: 42
+  num_samples: 100
+  output_dir: "outputs/robustness"
+  corruptions:
+    gaussian_noise: [0.02, 0.05, 0.10]
+    salt_pepper: [0.01, 0.03, 0.06]
+    low_light: [0.60, 0.40, 0.20]
+    motion_blur: [5, 11, 17]
+    defocus_blur: [3, 7, 11]
+    contrast: [0.80, 0.60, 0.40]
+    fog: [0.20, 0.40, 0.60]
+    rain: [0.25, 0.50, 0.75]
+    snow: [0.25, 0.50, 0.75]
+    shadows: [1, 3, 5]
+    occlusions: [1, 3, 5]
+    lens_distortion: [0.05, 0.10, 0.15]
+
+profiling:
+  output_dir: "outputs/profiling"
+  resolutions: [[256, 256], [384, 384], [518, 518], [480, 640]]
+  backends: ["pytorch", "onnx_cpu", "openvino_cpu"]
+  warmup: 5
+  runs: 30
+  # A exportação usa <output_dir>/exported para não colidir entre execuções.

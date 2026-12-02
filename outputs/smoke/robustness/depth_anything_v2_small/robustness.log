@@ -1,0 +1,10 @@
+2026-11-04 21:59:41,844 | INFO | depth_estimation | NYU Depth V2: 1014 amostras em split calibration (seed=42)
+2026-11-04 21:59:45,115 | INFO | depth_estimation | Calibrador: scale=0.100242 shift=0.177772 pixels=500000 rmse_inverso=0.116101
+2026-11-04 21:59:45,118 | INFO | depth_estimation | NYU Depth V2: 218 amostras em split test (seed=42)
+2026-11-04 21:59:51,256 | INFO | depth_estimation | gaussian_noise severidade 0.02: AbsRel=0.1676 RMSE=0.6896
+2026-11-04 21:59:53,950 | INFO | depth_estimation | gaussian_noise severidade 0.05: AbsRel=0.1705 RMSE=0.7144
+2026-11-04 21:59:56,634 | INFO | depth_estimation | gaussian_noise severidade 0.1: AbsRel=0.1737 RMSE=0.7434
+2026-11-04 21:59:59,266 | INFO | depth_estimation | low_light severidade 0.6: AbsRel=0.1708 RMSE=0.7017
+2026-11-04 22:00:01,962 | INFO | depth_estimation | low_light severidade 0.4: AbsRel=0.1722 RMSE=0.7103
+2026-11-04 22:00:04,613 | INFO | depth_estimation | low_light severidade 0.2: AbsRel=0.1759 RMSE=0.7218
+2026-11-04 22:00:04,783 | INFO | depth_estimation | Robustez concluída: outputs\smoke\robustness\depth_anything_v2_small

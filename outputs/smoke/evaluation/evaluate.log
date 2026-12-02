@@ -1,0 +1,32 @@
+2026-10-26 23:23:28,855 | INFO | depth_estimation | Dispositivo: cpu
+2026-10-26 23:23:30,788 | INFO | depth_estimation | NYU Depth V2: 1014 amostras em split calibration (seed=42)
+2026-10-26 23:23:36,271 | INFO | depth_estimation | Calibrador: scale=0.100242 shift=0.177772 pixels=500000 rmse_inverso=0.116101
+2026-10-26 23:23:36,274 | INFO | depth_estimation | NYU Depth V2: 218 amostras em split test (seed=42)
+2026-10-26 23:23:37,984 | INFO | depth_estimation | Lote 1 concluído
+2026-10-26 23:23:39,417 | INFO | depth_estimation | Lote 2 concluído
+2026-10-26 23:23:41,075 | INFO | depth_estimation | Lote 3 concluído
+2026-10-26 23:23:42,535 | INFO | depth_estimation | Lote 4 concluído
+2026-10-26 23:23:43,962 | INFO | depth_estimation | Lote 5 concluído
+2026-10-26 23:23:45,524 | INFO | depth_estimation | Lote 6 concluído
+2026-10-26 23:23:46,825 | INFO | depth_estimation | Lote 7 concluído
+2026-10-26 23:23:48,340 | INFO | depth_estimation | Lote 8 concluído
+2026-10-26 23:23:49,665 | INFO | depth_estimation | Lote 9 concluído
+2026-10-26 23:23:51,040 | INFO | depth_estimation | Lote 10 concluído
+2026-10-26 23:23:51,340 | INFO | depth_estimation | Métricas: {'abs_rel': 0.14705225671645072, 'sq_rel': 0.09985098406939566, 'rmse': 0.6102475880127078, 'rmse_log': 0.19835109547629307, 'delta_1': 0.7338962944332663, 'delta_2': 0.9880285881958417, 'delta_3': 0.9991037894030852, 'pixel_count': 2385600}
+2026-10-26 23:23:51,341 | INFO | depth_estimation | Resultados em outputs\smoke\evaluation
+2026-10-27 00:34:10,032 | INFO | depth_estimation | Dispositivo: cpu
+2026-10-27 00:34:11,475 | INFO | depth_estimation | NYU Depth V2: 1014 amostras em split calibration (seed=42)
+2026-10-27 00:34:13,824 | INFO | depth_estimation | Calibrador: scale=0.100242 shift=0.177772 pixels=500000 rmse_inverso=0.116101
+2026-10-27 00:34:13,826 | INFO | depth_estimation | NYU Depth V2: 218 amostras em split test (seed=42)
+2026-10-27 00:34:14,636 | INFO | depth_estimation | Lote 1 concluído
+2026-10-27 00:34:15,425 | INFO | depth_estimation | Lote 2 concluído
+2026-10-27 00:34:16,232 | INFO | depth_estimation | Lote 3 concluído
+2026-10-27 00:34:17,051 | INFO | depth_estimation | Lote 4 concluído
+2026-10-27 00:34:17,812 | INFO | depth_estimation | Lote 5 concluído
+2026-10-27 00:34:18,586 | INFO | depth_estimation | Lote 6 concluído
+2026-10-27 00:34:19,370 | INFO | depth_estimation | Lote 7 concluído
+2026-10-27 00:34:20,137 | INFO | depth_estimation | Lote 8 concluído
+2026-10-27 00:34:20,932 | INFO | depth_estimation | Lote 9 concluído
+2026-10-27 00:34:21,720 | INFO | depth_estimation | Lote 10 concluído
+2026-10-27 00:34:21,896 | INFO | depth_estimation | Métricas: {'abs_rel': 0.14705225671645072, 'sq_rel': 0.09985098406939566, 'rmse': 0.6102475880127078, 'rmse_log': 0.19835109547629307, 'delta_1': 0.7338962944332663, 'delta_2': 0.9880285881958417, 'delta_3': 0.9991037894030852, 'pixel_count': 2385600}
+2026-10-27 00:34:21,897 | INFO | depth_estimation | Resultados em outputs\smoke\evaluation
